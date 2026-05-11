@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FoodieHub Restaurant</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+
+    <div class="logo">FoodieHub</div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Reservation</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="nav-icons">
+        <i class="fas fa-search"></i>
+        <i class="fas fa-shopping-cart"></i>
+    </div>
+
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="left-content">
+
+            <h1>Enjoy Every Bite, Taste the Magic</h1>
+
+            <p>
+                Discover handcrafted meals made with premium ingredients
+                and unforgettable taste.
+            </p>
+
+            <button>Book A Table</button>
+
+        </div>
+
+        <div class="right-content">
+
+            <div class="slider">
+                <img src="images/dish1.jpg" class="slide active">
+                <img src="images/dish2.jpg" class="slide">
+                <img src="images/dish3.jpg" class="slide">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Features -->
+<section class="features">
+
+    <div class="feature-box">
+        <i class="fas fa-user-tie"></i>
+        <h2>Master Chef</h2>
+        <p>Professional chefs creating premium dishes.</p>
+    </div>
+
+    <div class="feature-box">
+        <i class="fas fa-utensils"></i>
+        <h2>Quality Food</h2>
+        <p>Fresh ingredients with premium quality taste.</p>
+    </div>
+
+    <div class="feature-box">
+        <i class="fas fa-bell-concierge"></i>
+        <h2>Best Service</h2>
+        <p>Fast and premium customer-first service.</p>
+    </div>
+
+</section>
+
+<!-- Menu -->
+<section class="menu-section">
+
+    <div class="menu-heading">
+        <h3>---- Our Menu ----</h3>
+        <h1>Tasty And Good Price</h1>
+    </div>
+
+    <div class="menu-buttons">
+                <button onclick="showMenu('breakfast')">Breakfast</button>
+                <button onclick="showMenu('lunch')">Lunch</button>
+                <button onclick="showMenu('dinner')">Dinner</button>
+                <button onclick="showMenu('desserts')">Desserts</button>
+                <button onclick="showMenu('drinks')">Drinks</button>
+            </div>
+
+    <div class="menu-content">
+
+        <div class="menu-slider">
+            <div class="menu-slide-track">
+                <img src="images/dish1.jpg">
+                <img src="images/dish2.jpg">
+                <img src="images/dish3.jpg">
+                <img src="images/dish1.jpg">
+                <img src="images/dish2.jpg">
+                <img src="images/dish3.jpg">
+            </div>
+        </div>
+
+        <div class="menu-items">
+
+            <div class="menu-card">
+                <div class="dish-top">
+                    <h2>Chicken Burger</h2>
+                    <span>$12</span>
+                </div>
+                <p>Crispy burger with premium fillings.</p>
+            </div>
+
+            <div class="menu-card">
+                <div class="dish-top">
+                    <h2>Italian Pizza</h2>
+                    <span>$18</span>
+                </div>
+                <p>Cheese-loaded pizza with rich toppings.</p>
+            </div>
+
+            <div class="menu-card">
+                <div class="dish-top">
+                    <h2>Special Pasta</h2>
+                    <span>$15</span>
+                </div>
+                <p>Authentic creamy pasta with special recipe.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Reservation -->
+<section class="reservation-section">
+
+    <div class="reservation-left">
+
+        <div class="reservation-heading">
+            <h3>---- Make A Reservation ----</h3>
+            <h1>Book Your Perfect Table</h1>
+        </div>
+
+        <form class="reservation-form">
+
+            <div class="input-box">
+                <i class="fas fa-phone"></i>
+                <input type="tel" placeholder="Phone Number">
+            </div>
+
+            <div class="input-box">
+                <i class="fas fa-users"></i>
+                <select>
+                    <option>Select Persons</option>
+                    <option>1 Person</option>
+                    <option>2 Persons</option>
+                    <option>3 Persons</option>
+                    <option>4 Persons</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <i class="fas fa-calendar"></i>
+                <input type="date">
+            </div>
+
+            <div class="input-box">
+                <i class="fas fa-clock"></i>
+                <input type="time">
+            </div>
+
+            <button class="reserve-btn">Find Table</button>
+
+        </form>
+
+    </div>
+
+    <div class="reservation-right">
+        <img src="images/restaurant.jpg">
+    </div>
+
+</section>
+
+<!-- Services -->
+<section class="services-section">
+
+    <div class="services-heading">
+        <h3>---- Our Services ----</h3>
+        <h1>What We Focus On</h1>
+    </div>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <div class="circle-box"><span>01</span></div>
+            <h2>Reservation</h2>
+            <p>Quick table booking and fast confirmation.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="circle-box"><span>02</span></div>
+            <h2>Private Event</h2>
+            <p>Special event planning and private parties.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="circle-box"><span>03</span></div>
+            <h2>Food Taste</h2>
+            <p>Premium taste with unforgettable flavors.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="circle-box"><span>04</span></div>
+            <h2>Fast Service</h2>
+            <p>Quick delivery and fast serving process.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
